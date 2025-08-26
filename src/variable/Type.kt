@@ -22,6 +22,7 @@ fun main() {
 
     // 문자열 사이에 변수를 선언
     val age: Int = 27
-    val result: String = ""
+    val result: String = "이름은 ${name}이고, 나이는 ${age} 입니다."
     println(result)
+    println("이름은 ${name}이고, 나이는 ${age} 입니다.")
 }
