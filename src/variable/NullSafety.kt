@@ -21,5 +21,5 @@ fun main() {
     println("nullableNameLength == ${nullableNameLength}")
 
     // !! 연산자 활용 (개발자가 해당 변수는 절대 null이 아니라는 것을 지정하는 것, 컴파일 에러는 안나지만 실행하면 NPE 발생)
-    println(nullableName!!.length) // 웬만하면 사용 X
+//  println(nullableName!!.length) // 웬만하면 사용 X
 }

@@ -2,7 +2,7 @@ package variable
 
 fun main() {
     // 정수형 변수
-    val one: Int = 1
+    val one: Int = 1 // 코틀린에서의 Int는 Primitive타입이며 Integer는 Wrapper 객체 타입이다.
     val threeBillion: Long = 3000000000
     val oneLong = 1L // Long형 선언]
     val threeBillionUnderbar: Long = 3_000_000_000
